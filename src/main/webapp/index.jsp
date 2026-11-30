@@ -5,13 +5,14 @@
 <head>
     <title>Tic-Tac-Toe</title>
     <link rel="stylesheet" href="static/main.css">
+    <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 </head>
 <body>
 <h1>Tic-Tac-Toe</h1>
 
 <table>
     <tr>
-        <td onclick="window.location='/logic?click=0'">0</td>
+        <td onclick="window.location='/logic?click=0'">${data.get(0).getSign()}</td>
         <td onclick="window.location='/logic?click=1'">1</td>
         <td onclick="window.location='/logic?click=2'">2</td>
     </tr>

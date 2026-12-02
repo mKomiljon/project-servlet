@@ -1,16 +1,17 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>Tic-Tac-Toe</title>
-    <link rel="stylesheet" href="static/main.css">
-    <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/static/main.css">
+    <%@taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 </head>
 <body>
+
 <h1>Tic-Tac-Toe</h1>
 
 <table>
+    <tr>
     <tr>
         <td onclick="window.location='/logic?click=0'">${data.get(0).getSign()}</td>
         <td onclick="window.location='/logic?click=1'">1</td>
@@ -27,10 +28,6 @@
         <td onclick="window.location='/logic?click=8'">8</td>
     </tr>
 </table>
-
-<script>
-
-</script>
 
 </body>
 </html>

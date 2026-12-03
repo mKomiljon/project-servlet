@@ -24,5 +24,7 @@ public class InitServlet extends HttpServlet {
         currentSession.setAttribute("field", field);
         currentSession.setAttribute("data", data);
         getServletContext().getRequestDispatcher("/index.jsp").forward(req, resp);
+        currentSession.removeAttribute("winner");
+        currentSession.removeAttribute("draw");
     }
 }

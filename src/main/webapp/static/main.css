@@ -1,12 +1,84 @@
-td {
-    border: 1px solid #ccc;
-    padding: 10px;
+/* Выравнивание всей страницы по центру экрана */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: #00FF00;
+    background-color: #E33C2F; /* Цвет фона страницы */
+}
+
+h1 {
+    /*text-align: center;*/
+    /*color: #00FF00; !* Цвет текста заголовка *!*/
+    /*font-size: 36px;*/
+    margin-bottom: 20px;
+}
+
+/* Стили таблицы и ячеек */
+table {
     border-collapse: separate;
+    border-spacing: 6px;
+}
+
+/* Ячейки игрового поля */
+
+td {
+    cursor: pointer;
+    border: 5px solid #3a3a52;
+    border-radius: 10px;
     width: 100px;
     height: 100px;
     text-align: center;
     vertical-align: middle;
     font-size: 50px;
+    background-color: #0449B8;    /* Цвет фона клетки */
+    color: white;          /* Цвет символов X и 0 */
     font-weight: bold;
     empty-cells: show;
+    transition: background-color 0.3s ease; /* Плавный переход цвета фона */
+}
+
+/* Подсветка клетки при наведении мыши */
+
+td:hover {
+    background-color: #383854;
+}
+
+td.CROSS {
+    color: #FF0000; /* Красный цвет для X */
+}
+td.NOUGHT {
+    color: #00FF00; /* Зеленый цвет для 0 */
+}
+
+/* Убираем стандартную полосу <hr> */
+hr {
+    display: none;
+}
+
+/* Стили кнопки Start again */
+button {
+    margin-top: 15px;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #0449B8;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #055be6;
+}
+
+button:active {
+    transform: scale(0.97);
 }

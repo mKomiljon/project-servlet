@@ -13,19 +13,19 @@
 
 <table>
     <tr>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=0'">${data.get(0).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=1'">${data.get(1).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=2'">${data.get(2).getSign()}</td>
+        <td class="${data.get(0)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=0'">${data.get(0).getSign()}</td>
+        <td class="${data.get(1)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=1'">${data.get(1).getSign()}</td>
+        <td class="${data.get(2)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=2'">${data.get(2).getSign()}</td>
     </tr>
     <tr>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=3'">${data.get(3).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=4'">${data.get(4).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=5'">${data.get(5).getSign()}</td>
+        <td class="${data.get(3)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=3'">${data.get(3).getSign()}</td>
+        <td class="${data.get(4)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=4'">${data.get(4).getSign()}</td>
+        <td class="${data.get(5)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=5'">${data.get(5).getSign()}</td>
     </tr>
     <tr>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=6'">${data.get(6).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=7'">${data.get(7).getSign()}</td>
-        <td onclick="window.location='${pageContext.request.contextPath}/logic?click=8'">${data.get(8).getSign()}</td>
+        <td class="${data.get(6)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=6'">${data.get(6).getSign()}</td>
+        <td class="${data.get(7)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=7'">${data.get(7).getSign()}</td>
+        <td class="${data.get(8)}" onclick="window.location='${pageContext.request.contextPath}/logic?click=8'">${data.get(8).getSign()}</td>
     </tr>
 </table>
 
@@ -49,18 +49,9 @@
 
 <script>
     function restart() {
-        $.ajax({
-            url: '/restart',
-            type: 'POST',
-            contentType: 'application/json; charset=UTF-8',
-            async: false,
-            success: function() {
-                location.reload();
-            }
-        });
+        window.location = '${pageContext.request.contextPath}/restart';
     }
 </script>
 
 </body>
-
 </html>
